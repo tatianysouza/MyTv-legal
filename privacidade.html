@@ -182,14 +182,14 @@
 
     <header class="hero">
       <h1>Política de <span class="light">Privacidade</span></h1>
-      <p class="updated">Última atualização: 27 de outubro de 2026</p>
+      <p class="updated">Última atualização: 25 de dezembro de 2026</p>
     </header>
 
     <article class="panel">
       <div class="text">
         <h2>Quem somos</h2>
         <p>O MYTV é um aplicativo para organizar e acompanhar os filmes e séries que você assiste. Esta política explica quais dados o aplicativo usa, para quê, com base em quê, por quanto tempo e como você exerce seus direitos.</p>
-        <p><strong>Responsável pelo aplicativo:</strong> Tatiany de Souza Albuquerque. Contato e canal para assuntos de proteção de dados, para titulares e para a ANPD: <a href="mailto:todosloude@gmail.com">todosloude@gmail.com</a></p>
+        <p><strong>Responsável pelo aplicativo:</strong> Tatiany de Souza Albuquerque, que publica o app “MYTV: séries, filmes e animes” no Google Play como Golden Bity. Contato e canal para assuntos de proteção de dados, para titulares e para a ANPD: <a href="mailto:todosloude@gmail.com">todosloude@gmail.com</a></p>
 
         <h2>Onde seus dados ficam guardados</h2>
         <p>No MYTV você conecta o seu próprio projeto do Firebase, um serviço do Google. A sua conta e a sua biblioteca ficam dentro desse projeto, que pertence a você.</p>
@@ -197,7 +197,7 @@
 
         <h2>Dados que o aplicativo usa</h2>
         <p><strong>Conta:</strong> e-mail e senha, usados para entrar. Eles são tratados pelo Firebase Authentication, no seu projeto.</p>
-        <p><strong>Perfil:</strong> o nome que você escolher e, se quiser, uma foto de perfil (escolhida na galeria ou por link) e um banner.</p>
+        <p><strong>Perfil:</strong> o nome que você escolher e, se quiser, uma foto de perfil (escolhida na galeria ou por link) e um banner. A foto escolhida na galeria fica no aparelho, e no seu Firebase é salvo apenas o caminho do arquivo.</p>
         <p><strong>Biblioteca:</strong> séries e filmes que você adicionar, episódios e filmes marcados como assistidos e as listas que você criar.</p>
         <p><strong>Importação:</strong> se você importar seus dados do TV Time, os arquivos que você escolher são lidos no próprio aparelho e o conteúdo é salvo na sua biblioteca.</p>
         <p><strong>No aparelho:</strong> a chave do seu projeto do Firebase, a sessão de login e, se você informar, a sua chave do TMDB ficam no armazenamento seguro do aparelho. Algumas preferências de funcionamento do app também ficam guardadas localmente.</p>
@@ -211,7 +211,7 @@
         <p><strong>Firebase (Google):</strong> guarda a sua conta e a sua biblioteca, no projeto que você conectou.</p>
         <p><strong>TMDB:</strong> o aplicativo consulta o TMDB para mostrar informações, imagens, elencos e títulos traduzidos. Nesses pedidos vão os títulos que você busca e os identificadores das produções, e o TMDB recebe o endereço IP do seu aparelho, como em qualquer acesso à internet. Este produto usa a API do TMDB, mas não é endossado nem certificado pelo TMDB.</p>
         <p><strong>Supabase:</strong> o aplicativo baixa avisos, a versão mínima aceita e outras configurações do serviço. É só leitura: nenhum dado da sua conta é enviado.</p>
-        <p>Links externos, como trailers no YouTube ou o Console do Firebase, abrem no navegador ou em outro aplicativo e passam a seguir as políticas deles.</p>
+        <p>Links externos, como trailers no YouTube ou o Console do Firebase, abrem no navegador ou em outro aplicativo e passam a seguir as políticas deles. As miniaturas dos trailers são carregadas do YouTube (Google), e as imagens que você adiciona por link são carregadas do site de origem. Esses serviços recebem o endereço IP do aparelho.</p>
 
         <h2>Transferência internacional</h2>
         <p>Os serviços acima (Google/Firebase, Supabase e TMDB) podem processar dados em servidores fora do Brasil. No Firebase, a localização do seu banco de dados é a que você escolheu ao criar o seu projeto. Esse processamento acontece apenas para o aplicativo funcionar, conforme as políticas de cada serviço.</p>
@@ -225,8 +225,13 @@
         <p>Não exibe anúncios, não faz análise de uso nem rastreamento, não vende nem compartilha seus dados com terceiros para outros fins.</p>
         <p>Não usa localização, contatos, câmera nem microfone. Para a foto de perfil, o aplicativo usa o seletor de fotos do sistema e recebe apenas a imagem que você escolher, sem acesso ao resto da galeria.</p>
 
-        <h2>Segurança</h2>
-        <p>A comunicação com os serviços acontece por conexão criptografada (HTTPS). Suas credenciais ficam no armazenamento seguro do aparelho, e o app exige senhas com um mínimo de segurança. Nenhum sistema é totalmente imune a falhas, por isso recomendamos usar uma senha exclusiva.</p>
+        <h2>Segurança e tratamento dos dados</h2>
+        <p>O MYTV trata seus dados pessoais com os procedimentos abaixo. O aplicativo não pede dados pessoais sensíveis, como saúde, biometria, religião ou opinião política.</p>
+        <p>Criptografia: a comunicação com o Firebase, o TMDB e o Supabase usa conexão criptografada (HTTPS). O Firebase Authentication e o Realtime Database também criptografam os dados armazenados.</p>
+        <p>Credenciais: a sua senha é enviada ao Firebase Authentication e não é salva pelo aplicativo. A sessão de login, a chave do projeto e a chave do TMDB ficam no armazenamento seguro do aparelho.</p>
+        <p>Controle de acesso: novas contas exigem senha com pelo menos 8 caracteres, uma letra maiúscula e um símbolo. Para trocar a senha ou excluir a conta, é preciso confirmar a senha atual.</p>
+        <p>Seu banco de dados: quem pode ler e gravar é definido pelas regras de segurança do seu projeto do Firebase. Mantenha o acesso restrito ao seu próprio usuário. O aplicativo pode verificar se o banco está aberto sem login e avisar você.</p>
+        <p>Nenhum sistema é totalmente imune a falhas, por isso recomendamos usar uma senha exclusiva.</p>
 
         <h2>Seus direitos</h2>
         <p>Pela LGPD (art. 18), você pode pedir: (1) confirmação de que existe tratamento dos seus dados; (2) acesso aos dados; (3) correção de dados incompletos, inexatos ou desatualizados; (4) anonimização, bloqueio ou eliminação de dados desnecessários, excessivos ou tratados em desacordo com a lei; (5) portabilidade dos dados; (6) eliminação dos dados tratados com o seu consentimento; (7) informação sobre com quem os dados foram compartilhados; (8) informação sobre a possibilidade de não dar consentimento e suas consequências; (9) revogação do consentimento.</p>
